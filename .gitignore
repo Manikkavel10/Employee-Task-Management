@@ -10,9 +10,9 @@ pnpm-debug.log*
 # ===========================
 # Environment Variables
 # ===========================
-.env
-.env.local
-.env.*.local
+# .env
+# .env.local
+# .env.*.local
 
 # ===========================
 # Build Output
